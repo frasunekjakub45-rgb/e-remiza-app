@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Remiza Mobile</title>
+    <style>
+        body { font-family: sans-serif; background: #121212; color: white; text-align: center; padding: 20px; }
+        .alarm-card { background: #1e1e1e; border: 2px solid #ff4444; border-radius: 20px; padding: 20px; margin-top: 20px; }
+        .btn-jade { background: #00c851; color: white; padding: 20px; width: 80%; border: none; border-radius: 10px; font-size: 20px; font-weight: bold; margin-top: 20px; }
+        .btn-nie { background: #ff4444; color: white; padding: 15px; width: 80%; border: none; border-radius: 10px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>🚨 ALARM OSP 🚨</h1>
+    <div class="alarm-card">
+        <h2>{{ alarm.zdarzenie }}</h2>
+        <p>📍 <b>Adres:</b> {{ alarm.adres }}</p>
+        <p>🚒 <b>Siły:</b> {{ ", ".join(alarm.jednostki) }}</p>
+        <p>⏰ <b>Godzina:</b> {{ alarm.czas }}</p>
+    </div>
+
+    <button class="btn-jade" onclick="alert('Zgłoszono wyjazd!')">JADĘ DO REMIZY</button>
+    <button class="btn-nie" onclick="alert('Zgłoszono brak możliwości')">NIE MOGĘ</button>
+</body>
+</html>
